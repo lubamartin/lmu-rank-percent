@@ -21,7 +21,7 @@ When a post-race screen includes both a real `%` delta and an arrow adjustment, 
 3. In PowerShell:
 
 ```powershell
-cd "path\to\LMU_Rank_Percent_v1.1.0"
+cd "path\to\LMU_Rank_Percent_v1.2.3"
 Set-ExecutionPolicy -Scope Process Bypass
 .\install.ps1
 ```
