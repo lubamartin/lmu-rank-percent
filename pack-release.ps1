@@ -9,7 +9,7 @@ $Root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $Version = (Get-Content (Join-Path $Root "VERSION") -Raw).Trim()
 if (-not $OutDir) { $OutDir = Join-Path $Root "dist" }
 
-$FolderName = "LMU_Rank_Percent_v$Version"
+$FolderName = "LMU_Mods_v$Version"
 $Stage = Join-Path $OutDir $FolderName
 $ZipPath = Join-Path $OutDir "$FolderName.zip"
 
@@ -18,7 +18,10 @@ New-Item -ItemType Directory -Path $Stage -Force | Out-Null
 
 $files = @(
   "install.ps1",
+  "install-gui.ps1",
+  "mod-core.ps1",
   "uninstall.ps1",
+  "Install Mods.bat",
   "README.md",
   "VERSION"
 )
